@@ -1,1 +1,93 @@
+# Excel Data Analysis
 
+## Overview
+Excel was used to analyze e-commerce sales data extracted from MySQL and generate business insights using Pivot Tables, Pivot Charts, and KPI reporting. The analysis helped identify customer behavior, sales trends, product performance, and regional business growth.
+
+---
+
+## Analysis Performed
+
+### Credit Limit Analysis
+- Evaluated customer credit limits across different customer segments.
+- Identified customers with high credit exposure.
+- Visualized credit distribution using Pivot Charts.
+
+### Late Shipping Analysis
+- Analyzed customers affected by delayed shipments.
+- Measured shipment delays and their impact on customer satisfaction.
+- Highlighted operational bottlenecks in the delivery process.
+
+### Customers Over Credit Limit
+- Identified customers exceeding their assigned credit limits.
+- Assessed potential financial risks and payment concerns.
+
+### Office Sales by Customer Country
+- Compared sales performance across office locations and customer countries.
+- Identified top-performing regions and revenue contributors.
+
+### Products Purchased Together
+- Analyzed frequently purchased product combinations.
+- Generated insights for cross-selling and product bundling opportunities.
+
+### Sales and Country Overview
+- Evaluated country-wise revenue performance.
+- Compared market contributions across regions.
+
+### Sales Value Trend Analysis
+- Calculated changes in sales value between consecutive orders.
+- Identified sales growth patterns and revenue fluctuations over time.
+
+---
+
+## Excel Features Used
+
+- Pivot Tables
+- Pivot Charts
+- Conditional Formatting
+- Data Filtering and Sorting
+- KPI Reporting
+- Calculated Fields
+
+---
+
+## Key Insights
+
+- Identified high-value customers and profitable markets.
+- Detected shipment delays affecting customer satisfaction.
+- Discovered frequently purchased product combinations.
+- Analyzed regional sales performance and growth opportunities.
+- Tracked revenue trends and business performance metrics.
+
+---
+
+## Excel Dashboard Snapshots
+
+### Snapshot 1 – Customer & Credit Analysis
+![Dashboard 1](images/excel_dashboard_1.png)
+
+### Snapshot 2 – Sales Performance Analysis
+![Dashboard 2](images/excel_dashboard_2.png)
+
+### Snapshot 3 – Country & Product Analysis
+![Dashboard 3](images/excel_dashboard_3.png)
+
+---
+
+## Business Impact
+
+This analysis enables businesses to:
+
+- Monitor sales performance effectively.
+- Identify profitable customer segments.
+- Improve operational efficiency.
+- Discover cross-selling opportunities.
+- Make data-driven business decisions.
+
+---
+
+## Conclusion
+
+The Excel analysis transformed raw e-commerce data into actionable business insights through interactive reports and visualizations. By leveraging Pivot Tables, Pivot Charts, and KPI tracking, the project demonstrates practical business intelligence and data analytics skills applicable to real-world business scenarios.
+
+
+in preview it is looking like this
